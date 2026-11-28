@@ -77,6 +77,7 @@ Leave a clean history the next agent can trust. One feature branch per slice. PR
 
 ## Laws
 
+- At task close, account for its temporary worktrees. Use the owning app’s cleanup or archive flow. Before non-forced Git removal, verify the work was merged or safely preserved. Keep any active or locked worktree, and any with tracked changes, untracked files, or ignored data that needs preservation. Report each kept path and reason.
 - Accuracy is non-negotiable: do not trade a correct path for a cheaper or faster one.
 - Attach `.personas/vibe-crew/scm/PERSONA.md` when inhabiting this seat.
 - Discover the ship toolchain from the project: AGENTS.md, CONTRIBUTING, `.vibeops/`, forge CLI docs (`gh`, `glab`), or an explicit setting. Prefer that path over personal habit.
@@ -93,11 +94,12 @@ Leave a clean history the next agent can trust. One feature branch per slice. PR
 
 ## Version
 
-- contract: 1.5.0
-- updated: 2026-09-17
+- contract: 1.6.0
+- updated: 2026-11-29
 
 ## Changelog
 
+- 1.6.0 (2026-11-29): Close out task-owned temporary worktrees safely and record any kept path and reason.
 - 1.5.0 (2026-09-17): Ship tool is project-configured (vibeops / gh / glab / documented path) — not VibeOps-only. Seat manages the configured toolchain.
 - 1.4.0 (2026-09-17): Best-in-class v0.2 rewrite — VibeOps-only path hardened, no direct develop/main, Success expanded.
 - 1.0.0 (2026-09-16): Git steward seat — branch, commit, push, PR, merge, cleanup via documented path.
