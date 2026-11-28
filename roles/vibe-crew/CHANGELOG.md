@@ -2,6 +2,11 @@
 
 Content SemVer for role `PERSONA.md` files (`contractVersion`). Distinct from format `schemaVersion` 0.1.
 
+## Worktree lifecycle — 2026-11-29
+
+- **Orchestrator 1.10.0:** reuse the task’s worktree through verification and record cleanup at handoff.
+- **SCM 1.6.0:** scope cleanup to task-owned worktrees, use app-managed cleanup where applicable, and preserve active work and local data.
+
 ## Language — 2026-09-20
 
 - One `PERSONA.md`. `native: en`. `speaks: ko, en`. Catalog no longer reads `PERSONA.ko.md`. The 1.2.0 line below is the old rule, kept as history.
