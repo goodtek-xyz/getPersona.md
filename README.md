@@ -3,46 +3,23 @@
 # getPersona.md
 
 > ⭐ **If this helps your agents, please star the repo** — it helps others find it.
-> [Star on GitHub](https://github.com/goodtekxyz/getPersona.md)
+> [Star on GitHub](https://github.com/goodtek-xyz/getPersona.md)
 
-Give your AI agent a persona.
+Choose a voice for a conversation or add specialist guidance to a software project. A [PERSONA.md](PERSONA.md) file describes the voice, priorities, examples and boundaries.
 
-> **Don't describe the tone. Give the agent a contract it can follow.**
+## Try one voice or role
 
-**Product:** [getpersona.md/en](https://getpersona.md/en)
+1. Open the [public catalog](https://getpersona.md/en/personas/catalog) and pick a voice or [a developer role](https://getpersona.md/en/personas/catalog/vc-developer).
+2. Select **Copy Apply** and paste it into a chat. This asks the agent to read the public file from GitHub. No getPersona sign-in is needed.
+3. Ask it to confirm the file title and one relevant priority. If it cannot open links, attach the reviewed [voice file](public/jobs-keynote/PERSONA.md) or [role file](roles/vibe-crew/developer/PERSONA.md) and ask it to read that file for this conversation.
 
-## What this is
+One conversation leaves the project untouched. For published personal personas, use the file under `user/<slug>/PERSONA.md`. Keep private drafts out of public repositories.
 
-**PERSONA.md** is a one-page guide that makes an AI agent read, speak, and act as a persona.
+## Install Vibe Crew 2.0 for a project
 
-- **Your voice** — put one persona on an agent so it speaks the way you want
-- **Group personas** — give each role its own persona so a crew works as a team
+Use the [manual installation guide](roles/vibe-crew/README.md) to pin a reviewed version, preserve existing instructions and verify one exact [AGENTS.md block](roles/vibe-crew/AGENTS.section.md). It also covers Codex, Claude Code, updates, rollback and removal.
 
-On [getpersona.md/en](https://getpersona.md/en), pick a persona, copy **Apply**, and paste it into ChatGPT, Claude, or Cursor. No account needed to apply.
-
-## 30-second proof (Before / After Apply)
-
-Same prompt:
-
-> Introduce our product in one sentence. Tell me what matters.
-
-|                          | Reply                                                                     |
-| ------------------------ | ------------------------------------------------------------------------- |
-| **No contract**          | Generic assistant praise (“innovative solution… boost productivity…”)     |
-| **Apply `jobs-keynote`** | _It just works. We show the thing, then we name it. One idea. No filler._ |
-
-The model did not change — the one page the agent reads did. Try it on [getpersona.md](https://getpersona.md/#proof).
-
-## How to apply
-
-1. Open [getpersona.md/en](https://getpersona.md/en) and pick a persona.
-2. Optional: try a short chat on the site.
-3. Copy **Apply** into ChatGPT, Claude, or Cursor.
-4. That agent reads the persona and works in that voice.
-
-## After you apply
-
-The agent follows that persona’s tone, priorities, and limits. If it drifts, paste Apply again in a new chat.
+Before using [the web installer](https://getpersona.md/en/personas/apply/vibe-crew), inspect the generated instructions and files. Use them only if the nine roles match the reviewed 2.0 revision and its marked block, routine work can proceed directly and publishing remains a separate decision. If the tool requires an orchestrator at startup, asks to open a pull request automatically or cannot show the files, use the manual steps.
 
 ## Add a personal persona
 
@@ -61,17 +38,6 @@ roles/     role / group personas
 ```
 
 Listed crews: [vibe-crew](./roles/vibe-crew/) · [blog-author](./roles/blog-author/)
-
-## For developers (optional)
-
-```bash
-git clone --filter=blob:none --sparse https://github.com/goodtekxyz/getPersona.md.git
-cd getPersona.md
-git sparse-checkout set roles/vibe-crew/developer
-cat roles/vibe-crew/developer/PERSONA.md
-```
-
-Most people only need Apply on the site.
 
 ## Made by goodtek.
 

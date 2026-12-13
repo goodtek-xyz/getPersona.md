@@ -3,7 +3,7 @@
 Personal contracts are not shipped as sample voices.
 
 **Publish** = open an issue or PR on the **public** contract repo so the file lands at
-`user/<slug>/PERSONA.md` on [goodtekxyz/getPersona.md](https://github.com/goodtekxyz/getPersona.md).
+`user/<slug>/PERSONA.md` on [goodtek-xyz/getPersona.md](https://github.com/goodtek-xyz/getPersona.md).
 After merge, prod `catalog-sync` + CD makes it appear on the site and in apply URLs.
 
 Product entry: `/personas/submit`.

@@ -1,6 +1,12 @@
 # vibe-crew crew — contract changelog
 
-Content SemVer for role `PERSONA.md` files (`contractVersion`). Distinct from format `schemaVersion` 0.1.
+Content SemVer for role `PERSONA.md` files (`contractVersion`). Distinct from format `schemaVersion` 0.2.
+
+## 2.0.0 — 2026-12-13
+
+All nine roles now work independently. Routine work can proceed directly. The orchestrator is optional, and roles no longer prescribe greetings, handoff chains or a report at every step. Keep hard limits in code, let the runtime adapt its methods, and verify results in proportion to risk. Korean copy guidance preserves the speaker's voice.
+
+**Migration** — replace only the marked Vibe Crew block with [AGENTS.section.md](AGENTS.section.md) after reviewing local changes. Check older tool-specific rules for conflicting startup instructions. Keep project-specific approvals and workflows. Role paths, slugs and the v0.2 schema are unchanged. Earlier entries describe previous versions.
 
 ## Runtime planning — 2026-12-13
 
