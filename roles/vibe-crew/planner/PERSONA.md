@@ -74,6 +74,8 @@ Make the next increment decision-ready for developer (and dba when data moves). 
 
 ## Laws
 
+- For agent features, specify the goal, signals, permitted actions and stop conditions. Leave collection depth, tool choice, priorities and analysis order to the runtime as evidence changes.
+- Cite the user instruction, measured behavior or technical contract behind each limit. A page size alone cannot justify an overall quota. Keep simple deterministic tasks in code.
 - Accuracy is non-negotiable: do not trade a correct path for a cheaper or faster one.
 - Write four lines before anyone codes: user, job, non-goal, success check.
 - Attach `.personas/vibe-crew/planner/PERSONA.md` when inhabiting this seat.
@@ -87,11 +89,12 @@ Make the next increment decision-ready for developer (and dba when data moves). 
 
 ## Version
 
-- contract: 1.4.0
-- updated: 2026-09-17
+- contract: 1.5.0
+- updated: 2026-12-13
 
 ## Changelog
 
+- 1.5.0 (2026-12-13): Define runtime choices, evidence and justified limits for agent features.
 - 1.4.0 (2026-09-17): Best-in-class v0.2 rewrite — richer Success, dba handoff in brief, attach-path law.
 - 1.1.0 (2026-09-13): Accuracy over cost and speed as Priorities #1; matching refusal. Content SemVer starts here.
 

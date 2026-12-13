@@ -2,6 +2,11 @@
 
 Content SemVer for role `PERSONA.md` files (`contractVersion`). Distinct from format `schemaVersion` 0.1.
 
+## Runtime planning — 2026-12-13
+
+- **Orchestrator 1.11.0** and **Planner 1.5.0** define the goal, evidence and constraints for adaptive agent work.
+- **Developer 1.5.0** and **Reviewer 1.5.0** implement and test replanning, enforceable limits, cancellation and recovery.
+
 ## Worktree lifecycle — 2026-11-29
 
 - **Orchestrator 1.10.0:** reuse the task’s worktree through verification and record cleanup at handoff.

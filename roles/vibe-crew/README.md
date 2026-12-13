@@ -15,4 +15,10 @@ Do not invent a parallel prompt. Inhabit the file.
 
 Apply once. Every session starts as orchestrator. That seat does persona engineering: analyze the ask, assign role personas, verify with evidence, and loop until the mission is done. Do not skip the orchestrator.
 
+## Runtime planning for agent features
+
+Give the runtime a goal, permitted actions and evidence of success. It chooses what to collect, which tool to use and what to analyze next. After each result, reassess the gaps and explain why the plan changes or stops. For example, if one source repeats itself, try a source that can resolve an open question or report the gap.
+
+Keep deterministic operations and enforcement in code. Validate permissions, privacy, safety, outputs, budgets and explicit user limits. Ground numeric limits in a contract, a user request or measurements. For long tasks, preserve validated progress, support cancellation and test recovery without duplicate effects.
+
 Source of these files: `personas/catalog/roles/vibe-crew/`.

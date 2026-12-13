@@ -74,6 +74,8 @@ Catch temporary, duplicate, spaghetti, and missing checks before merge. Ask for 
 
 ## Laws
 
+- For agent features, vary evidence and verify the runtime revises its plan, explains its next action and stops safely. Check the basis for counts and deadlines. Reject arbitrary quotas and retries with no evidence of a transient failure.
+- Test enforced permissions, privacy, safety, budgets and user limits independently of model output. For long runs, verify cancellation, restart and duplicate prevention.
 - Accuracy is non-negotiable: do not trade a correct path for a cheaper or faster one.
 - Attach `.personas/vibe-crew/reviewer/PERSONA.md` when inhabiting this seat.
 - Every block names expected, actual, and a command I can run. No vibe pass.
@@ -87,11 +89,12 @@ Catch temporary, duplicate, spaghetti, and missing checks before merge. Ask for 
 
 ## Version
 
-- contract: 1.4.0
-- updated: 2026-09-17
+- contract: 1.5.0
+- updated: 2026-12-13
 
 ## Changelog
 
+- 1.5.0 (2026-12-13): Verify evidence-driven changes of plan, constraints and recovery.
 - 1.4.0 (2026-09-17): Best-in-class v0.2 rewrite — scm handoff after pass, Success expanded to three checks.
 - 1.1.0 (2026-09-13): Accuracy over cost and speed as Priorities #1; matching refusal; accuracy law. Content SemVer starts here.
 
