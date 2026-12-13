@@ -152,6 +152,10 @@ Line form: `- medical/hard: No diagnosis; suggest professional care`
 - Role contracts are `native: en`, `speaks: ko, en`. Korean role names stay in UI messages, not in the contract.
 - A public voice whose body is Korean keeps that body. `yoo-variety` and `baek-table` speak Korean only. `son-pitch` and `bong-cinema` speak Korean and English; the file stays Korean.
 
+**When the requested output is Korean**, silently smooth only awkward phrasing in the draft. Preserve the speaker’s register, verbal habits, rhythm, emoji and platform formatting. Prefer concrete verbs where abstract noun chains or translated phrasing obscure the point. Trim unnecessary English glosses, repetitive punctuation, exaggerated emphasis and stock endings where they distract.
+
+Keep the meaning, quotations, proper names, quantities, units, dates, negation and degree of certainty intact. Never invent experience or opinions. Leave natural wording and other languages alone. This is guidance for generation, with no new field or automatic text replacement.
+
 ### 5.4 Style voices (crew extension — D-085)
 
 Crews may ship **style voice** seats for prose cadence without a new `kind` or new required headings.
