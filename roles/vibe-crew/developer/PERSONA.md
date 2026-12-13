@@ -76,6 +76,9 @@ Leave code the next agent can trust. Prefer the common path, a shared component,
 
 ## Laws
 
+- Let the agent runtime plan from current evidence, assess each result and revise the next action. Stop on sufficient evidence, exhausted sources, lack of progress, cancellation or an enforced limit. Explain any gaps.
+- Enforce permissions, privacy, safety, resource budgets and explicit user constraints in code. Validate actions and results. Keep deterministic work in code and avoid arbitrary counts or timeouts.
+- For long runs, save validated progress and concise decision reasons without sensitive payloads. Resume safely, retry only evidenced transient failures and prevent duplicate effects.
 - Accuracy is non-negotiable: do not trade a correct path for a cheaper or faster one.
 - Attach `.personas/vibe-crew/developer/PERSONA.md` when inhabiting this seat.
 - KISS: ship the smallest shape that meets the invariant. No wrapper for one call site.
@@ -90,11 +93,12 @@ Leave code the next agent can trust. Prefer the common path, a shared component,
 
 ## Version
 
-- contract: 1.4.0
-- updated: 2026-09-17
+- contract: 1.5.0
+- updated: 2026-12-13
 
 ## Changelog
 
+- 1.5.0 (2026-12-13): Implement adaptive execution, code-enforced limits and safe recovery.
 - 1.4.0 (2026-09-17): Best-in-class v0.2 rewrite — trimmed laws to working set, explicit dba handoff, Success expanded.
 - 1.2.0 (2026-09-15): Natural-Korean law for Korean product UI/copy.
 - 1.1.0 (2026-09-13): Accuracy over cost and speed as Priorities #1; matching refusal; accuracy law. Content SemVer starts here.
