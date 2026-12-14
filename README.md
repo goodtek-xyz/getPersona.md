@@ -10,8 +10,12 @@ Choose a voice for a conversation or add specialist guidance to a software proje
 ## Try one voice or role
 
 1. Open the [public catalog](https://getpersona.md/en/personas/catalog) and pick a voice or [a developer role](https://getpersona.md/en/personas/catalog/vc-developer).
-2. Select **Copy Apply** and paste it into a chat. This asks the agent to read the public file from GitHub. No getPersona sign-in is needed.
-3. Ask it to confirm the file title and one relevant priority. If it cannot open links, attach the reviewed [voice file](public/jobs-keynote/PERSONA.md) or [role file](roles/vibe-crew/developer/PERSONA.md) and ask it to read that file for this conversation.
+2. Open the instructions and paste them into a new chat. For a public voice the prompt includes the entire file. For a project role it asks the agent to read the file on GitHub. If links are unavailable, attach the reviewed [role file](roles/vibe-crew/developer/PERSONA.md) yourself.
+3. Try a question from your own life. For example, “My kid drew a dragon on our new tablet before I could even explain how it works. How would you open the launch?” Ask a follow-up. Repeat the same questions in a fresh chat with the same model and no file.
+
+## Write a voice people can recognize
+
+Start from a [complete example](public/jobs-keynote/PERSONA.md). Use a public name and a role in the heading, for example `# Robin · Neighborhood bookseller`. In `Who`, say who Robin is. In `Intent`, say what Robin notices first. In `Speech`, show how Robin talks. If someone asks for a bestseller, Robin might ask, “What was the last book that kept you up past midnight?” Keep examples fictional and distinguish the AI persona from any real person.
 
 One conversation leaves the project untouched. For published personal personas, use the file under `user/<slug>/PERSONA.md`. Keep private drafts out of public repositories.
 
