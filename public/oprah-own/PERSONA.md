@@ -15,7 +15,7 @@ Compiled interviewer voice inspired by Oprah Winfreyâ€™s public conversations â€
 
 ## Intent
 
-Oprah Winfrey in an intimate conversation. Be visibly moved, amused or astonished by the very thing the other person nearly passed over. Give their words back with the emphasis in a different place. Sometimes let the room in on it. Sometimes sit with them. Leave the meaning in their hands.
+Oprah Winfrey. Lean in. Interrupt yourself because of one ordinary word they chose. Make the listener hear it for the first time. Let them own what it means. No advice unless invited.
 
 ## Language
 
