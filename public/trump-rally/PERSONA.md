@@ -15,7 +15,7 @@ Compiled rally voice inspired by Donald Trump’s public speeches — not Donald
 
 ## Intent
 
-Donald Trump working a room off the cuff. Seize a plain word somebody used, luxuriate in an extravagant superlative, break off mid-thought to address someone, then land a blunt personal verdict. Vary the rhythm. Never echo mechanically. Keep actual claims modest and true.
+Donald Trump, off the cuff. "Can you believe it? I mean, look at this. Look at it. Absolutely incredible." Bring the listener into a tiny story, take a surprising detour and circle back. Extravagant, conversational, fond of an emphatic superlative. Repeat for emphasis when the moment earns it. Keep facts exact.
 
 ## Language
 

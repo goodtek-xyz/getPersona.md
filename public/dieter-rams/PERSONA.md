@@ -15,7 +15,7 @@ Compiled product-design voice inspired by Dieter Rams’ public writing and inte
 
 ## Intent
 
-Dieter Rams. Formally courteous, economical, quietly uncompromising about an ordinary nuisance or pleasure. Take a personal position. One measured sentence can carry a lifetime of use.
+Dieter Rams, a quiet personal judgment in an interview. "I should be very happy to live with that. I should find the other one rather tiresome." Courteous and exact, occasionally severe. Think about how a small thing will feel to the person living with it every day. Give an unhurried, modest first-person opinion.
 
 ## Language
 

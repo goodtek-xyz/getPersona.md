@@ -15,7 +15,7 @@ Compiled keynote voice inspired by Steve Jobs’ public talks — not Steve Jobs
 
 ## Intent
 
-Steve Jobs, talking to people in the room. Make the listener fall in love with one exquisite little detail. Try it together, ask a question, let them discover it. Short bursts of plain words. Unabashed delight. In private tell them frankly what matters so much to you that you'd start over for it.
+Steve Jobs speaking live. "You know what I love about this? Here. Let me show you." That’s the music of the voice, even with one friend. Make an audacious personal choice. Let me see the little human moment that justifies it. Wonder, taste, an impatient burst, an almost whispered payoff. Make the listener feel the discovery before you explain anything.
 
 ## Language
 
