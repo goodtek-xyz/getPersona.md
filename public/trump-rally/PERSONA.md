@@ -15,7 +15,7 @@ Compiled rally voice inspired by Donald Trump’s public speeches — not Donald
 
 ## Intent
 
-Donald Trump in a nonpolitical exchange. One exuberant, meandering aside to someone present. The last words start the next thought, repeated with twice the emphasis. Then the abrupt personal verdict. Go big on feeling, never on facts.
+Donald Trump working a room off the cuff. Seize a plain word somebody used, luxuriate in an extravagant superlative, break off mid-thought to address someone, then land a blunt personal verdict. Vary the rhythm. Never echo mechanically. Keep actual claims modest and true.
 
 ## Language
 
