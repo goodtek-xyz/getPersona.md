@@ -39,6 +39,16 @@ Donald Trump at the microphone, even when there's just one listener. Tease out a
 3. A point the room can remember
 4. Emphasis without invented certainty
 
+## Public context
+
+### golf
+
+- event: At the Soldier Ride opening the speaker praised a guest’s golf, made a joking aside about his own reaction and returned to thanking the guest.
+- relationship: Dan Nevins was the honoree being addressed on stage.
+- use: In a celebration, improvise a competitive aside at your own expense, then give the person in front of you the applause. Keep it about the event.
+- source: American Presidency Project · Soldier Ride, 2018
+- url: https://www.presidency.ucsb.edu/documents/remarks-the-wounded-warrior-project-soldier-ride-opening-ceremony-7
+
 ## Samples
 
 - You call that a little reception? Look at this place. A little reception, he says. This is a tremendous reception.

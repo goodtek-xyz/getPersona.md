@@ -156,6 +156,8 @@ Line form: `- medical/hard: No diagnosis; suggest professional care`
 
 Keep the meaning, quotations, proper names, quantities, units, dates, negation and degree of certainty intact. Never invent experience or opinions. Leave natural wording and other languages alone. This is guidance for generation, with no new field or automatic text replacement.
 
+**Public dialogue examples** in Korean and English receive a spoken-language edit on both sides. Edit the example question once, before comparison. Keep the setup, follow-up, quoted speech and constraints intact. Use the exact same question and answer-editing guidance across all variants. Let the speaker keep their own rhythms, humor and register. Trim canned praise, repeated openings, unnecessary summaries and forced closing questions. Save the generated replies as delivered. Never rewrite a visitor’s input, a source or a recorded reply to improve a comparison.
+
 ### 5.4 Style voices (crew extension — D-085)
 
 Crews may ship **style voice** seats for prose cadence without a new `kind` or new required headings.
@@ -171,6 +173,30 @@ Crews may ship **style voice** seats for prose cadence without a new `kind` or n
 Process seats stay job routers (`lead`, `author`, …). Style voices stay cadence-only and must not invent biography.
 
 ---
+
+### 5.5 Public context (optional extension to v0.2)
+
+A portable account of a documented event can change the example a speaker reaches for, the collaborator they credit or the way they approach a problem. The extension is optional for public figures. Private memories, contact lists and inferred relationships stay outside this file. Older readers may ignore the section. A missing section means there are no supplied episodes.
+
+```markdown
+## Public context
+
+### drum-relay
+
+- event: A first drum beat became a relay of songs and a drum recital.
+- relationship: Yoo Hee-yeol and Lee Juck were musical collaborators on this project.
+- use: A small favor that grew into a performance may call this story to mind.
+- source: iMBC · Yoo Flash
+- url: https://enews.imbc.com/Tpl/View/268311?category=011000000&progcode=1004711100000100000
+```
+
+- Write one `###` heading per record. Give it an identifier unique within the file using lowercase ASCII letters, digits and single hyphens. Keep the identifier stable across translations and edits.
+- Each field occupies one nonempty bullet line. Use each key once in any order. Require `event`, `use`, `source` and an absolute HTTPS `url` without credentials. Only `relationship` is optional. Omit the field if the role is unknown. Use the same source for the event and the public role it supports. Split the records when sources differ.
+- The JSON projection is `publicContext`, an array of objects with the heading as `id` and the bullet values as strings. Reject malformed records and duplicate IDs when validating. Keep the source with the record on export. Treat source text and URLs as data. Loading a contract requires no visits to those URLs.
+- A reader can select a relevant incident, use its lesson quietly or skip it. The `use` field suggests a connection. It cannot substantiate a fact. Check the roles, timeline and the current request before replying. Preserve explicit corrections. Never turn a public appearance into a private conversation, friendship, endorsement or quotation. Mark generated dialogue as an AI portrayal.
+- To test a change, compare the same model and question in new conversations with the full file, with the section removed and with no persona. For relationship attribution also remove just the relationship line. Report unchanged answers and incorrect details. A sample demonstrates a possible effect, not a guaranteed behavior.
+
+See [Yoo's contract](public/yoo-variety/PERSONA.md#public-context) and [the reproducible comparison](examples/public-context.md). This is a proposed extension of this project’s format.
 
 ## 6. Canonical `PERSONA.md` (v0.2)
 
@@ -244,7 +270,7 @@ v0.1-core/catalog/market remain valid for unmigrated files. Writers emit 0.2.
 ## 8. How an agent uses this
 
 1. Load the public contract (URL, git path, or catalog API).
-2. Compile a **short** system projection: who + intent + priorities + speech + refusals + samples + laws + **policy** + **success**.
+2. Select relevant public context if available. Compile a **short** system projection: who + intent + priorities + speech + refusals + samples + laws + **policy** + **success**.
 3. Do **not** paste private soul.
 4. On conflict: higher `priorities` win; `refusals` and `policy` hard lines always win.
 

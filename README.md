@@ -2,16 +2,27 @@
 
 # getPersona.md
 
-> ⭐ **If this helps your agents, please star the repo** — it helps others find it.
-> [Star on GitHub](https://github.com/goodtek-xyz/getPersona.md)
+One model, one question. Only one chat got [a PERSONA.md file](public/musk-x/PERSONA.md).
 
-Choose a voice for a conversation or add specialist guidance to a software project. A [PERSONA.md](PERSONA.md) file describes the voice, priorities, examples and boundaries.
+> We’re about to buy a robot just to peel the protective film off every part we get. What would you want to see before signing the order?
+
+**Plain AI**　A live run on our ugliest real parts—not a polished demo—showing it removes the film cleanly without scratching or slowing production.
+
+**With PERSONA.md**　First I’d ask why the film has to come off at all. Can the supplier stop applying it, or can it stay on through assembly?
+
+One answer tests the robot. The other asks whether the step belongs in the factory. [Open the file](public/musk-x/PERSONA.md#public-context) to see the decision behind that question.
+
+These are excerpts from generated dialogue. They are fictional. [Try the blind comparison](https://getpersona.md/en/compare/film) · [Read the format](PERSONA.md)
 
 ## Try one voice or role
 
 1. Open the [public catalog](https://getpersona.md/en/personas/catalog) and pick a voice or [a developer role](https://getpersona.md/en/personas/catalog/vc-developer).
 2. Open the instructions and paste them into a new chat. For a public voice the prompt includes the entire file. For a project role it asks the agent to read the file on GitHub. If links are unavailable, attach the reviewed [role file](roles/vibe-crew/developer/PERSONA.md) yourself.
 3. Try a question from your own life. For example, “My kid drew a dragon on our new tablet before I could even explain how it works. How would you open the launch?” Ask a follow-up. Repeat the same questions in a fresh chat with the same model and no file.
+
+## See what a relationship changes
+
+A short beat became a concert. Who picked up the beat? [Compare five pairs of answers](examples/public-context.md) with and without the relationship lines. [Inspect the source file](public/yoo-variety/PERSONA.md#public-context) and [run the offline check](examples/check-context.mjs). The proposed [Public context extension](PERSONA.md#55-public-context-optional-extension-to-v02) is optional.
 
 ## Write a voice people can recognize
 
@@ -42,6 +53,9 @@ roles/     role / group personas
 ```
 
 Listed crews: [vibe-crew](./roles/vibe-crew/) · [blog-author](./roles/blog-author/)
+
+> ⭐ **If this helps your agents, please star the repo** — it helps others find it.
+> [Star on GitHub](https://github.com/goodtek-xyz/getPersona.md)
 
 ## Made by goodtek.
 
