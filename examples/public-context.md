@@ -37,3 +37,22 @@ With Node.js, run `node examples/check-context.mjs` from the repository root. Th
 조언만 요청했을 때는 두 답변 모두 동료 이름을 언급하지 않았습니다. 그 결과를 보고 협업 과정을 직접 묻는 문항을 추가했습니다. 질문마다 두 조건을 한 번씩만 실행했으므로 일반적인 성능 향상이나 사용자 선호도를 뜻하지 않습니다. [다섯 질문과 답변 전문](public-context.json)에는 일상적인 공지와 사생활 요청도 남겼습니다.
 
 [원본](../public/yoo-variety/PERSONA.md)에서 `event`에 사건을, `relationship`에 공개적으로 확인된 당시 역할을 적습니다. `use`에는 어떤 상황에 참고할지, `source`와 `url`에는 확인할 자료를 남깁니다. 교류가 있었다는 사실에서 사적인 친분이나 속마음을 추정하지 않습니다.
+
+## Does one line still matter without a usage cue?
+
+The initial music relationship includes a cue to credit collaborators. We removed that cue from both inputs, then fixed four new Korean questions and the target names before running the panel. For each relevant question we omitted just the one relationship line about that event on the control side. For the unrelated questions the control omitted all three lines. Each trial started a new chat on the same model. We alternated which condition ran first. [All 24 replies in run order](relationship-holdout.json) are AI portrayals.
+
+| Names counted in each reply | Line omitted | Line present |
+|---|---:|---:|
+| Music relay · both Yoo Hee-yeol and Lee Juck | 0/3 | 3/3 |
+| Running Man · Kim Won-jun | 0/3 | 3/3 |
+| Room change · any of the three | 0/3 | 0/3 |
+| Pre-show advice, no anecdotes requested · any of the three | 0/3 | 0/3 |
+
+Yoo Hee-yeol alone was named in all three music controls. The contribution here is more complete attribution. Run `node examples/check-holdout.mjs` to check input hashes and literal name counts, or add `--print` for the exact question and prompt pairs. These counts cannot establish general accuracy, preference, independent sampling or cross-model performance. The model still adds unverified reactions to the trampoline story.
+
+## 이름을 말하라는 힌트 없이도 달라질까?
+
+양쪽에서 모두 ‘누가 이어받았는지 살린다’는 지시를 지웠습니다. 새 질문 네 개를 정해 각각 세 번씩 물었습니다. 음악과 런닝맨 질문은 해당 관계 한 줄만 바꿨습니다. 공지와 조언 질문은 관계 세 줄을 모두 빼고 비교했습니다.
+
+음악 질문에서는 관계가 없어도 유희열이 세 번 모두 나왔습니다. 이적까지 함께 언급한 답은 관계를 뺐을 때 0회, 넣었을 때 3회였습니다. 런닝맨에서 김원준을 언급한 답도 각각 0회와 3회였습니다. 공지와 조언 답변 12개에는 세 사람의 이름이 한 번도 나오지 않았습니다. 이름의 등장 여부만 집계했습니다. 방송 당시의 감정 등 모델이 덧붙인 묘사는 사실로 확인한 내용이 아닙니다.
