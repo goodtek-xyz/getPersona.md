@@ -8,6 +8,9 @@ const hash = (text) => createHash('sha256').update(text).digest('hex');
 const study = JSON.parse(await read('public-context.json'));
 const raw = await read('../public/yoo-variety/PERSONA.md');
 assert.equal(hash(raw), study.contractSha256);
+for (const row of study.cases) {
+  assert.equal(study.questionEditing.edited['study.' + row.id], row.question);
+}
 const assemble = (text) => study.systemTemplate.replace('{{PERSONA.md}}', () => text);
 const full = assemble(raw);
 const without = assemble(raw.replace(/^- relationship: .*\n/gm, ''));

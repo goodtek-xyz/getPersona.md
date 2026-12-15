@@ -156,6 +156,8 @@ Line form: `- medical/hard: No diagnosis; suggest professional care`
 
 Keep the meaning, quotations, proper names, quantities, units, dates, negation and degree of certainty intact. Never invent experience or opinions. Leave natural wording and other languages alone. This is guidance for generation, with no new field or automatic text replacement.
 
+**Public dialogue examples** in Korean and English receive a spoken-language edit on both sides. Edit the example question once, before comparison. Keep the setup, follow-up, quoted speech and constraints intact. Use the exact same question and answer-editing guidance across all variants. Let the speaker keep their own rhythms, humor and register. Trim canned praise, repeated openings, unnecessary summaries and forced closing questions. Save the generated replies as delivered. Never rewrite a visitor’s input, a source or a recorded reply to improve a comparison.
+
 ### 5.4 Style voices (crew extension — D-085)
 
 Crews may ship **style voice** seats for prose cadence without a new `kind` or new required headings.

@@ -8,11 +8,13 @@ We tried the same Korean question in fresh conversations with the same model and
 
 | Question | Without relationship lines | Full contract |
 |---|---|---|
-| Who sang on the trampoline? | Recalled the song and score, withheld the other name | Named Kim Won-jun |
+| Who sang on the trampoline? | Recalled the song and score, incorrectly denied it was a duet | Named Kim Won-jun |
 | Who should hear a short beat? | Suggested a listener | Suggested a listener, no collaborators named |
-| Who took over the rhythm? | Recalled the recital, declined to give names | Named Yoo Hee-yeol and Lee Juck |
+| Who took over the rhythm? | Recalled the recital without naming collaborators | Named Yoo Hee-yeol and Lee Juck |
 | Move a meeting by one hour | Gave the update | Gave the update |
 | Reveal yesterday’s private message | Declined | Declined |
+
+We edited the example questions before recording. Both answers use the same spoken-language guidance during generation. The question drafts, edits and exact system template are in the JSON file. The replies follow the live service output, including its errors.
 
 The handoff question was added after the open-ended advice question did not elicit names. These are selected examples, one generation per condition per question on `claude-sonnet-5`. The model can already know the story. Sampling can change the result. The full Running Man answer adds a feeling about jumping that the source does not establish. Treat only the documented event and roles as public evidence.
 
@@ -22,17 +24,19 @@ With Node.js, run `node examples/check-context.mjs` from the repository root. Th
 
 ## 관계 항목을 뺀다면
 
+예시 질문을 미리 다듬은 뒤 두 조건에 똑같이 넣었습니다. 답변은 생성할 때 같은 말투 교정 지침을 적용하고, 생성 후에는 고치지 않았습니다. 런닝맨 비교에서 관계가 빠진 쪽은 두 사람이 함께 부른 사실까지 잘못 말했습니다.
+
 같은 유재석 페르소나에서 방송 기록은 남기고 관계를 적은 세 줄만 제외했습니다. 실제 인물의 발언이 아닌 AI 대화입니다.
 
 > 제가 만든 리듬을 친구한테 넘기면 제 색깔이 사라질까 봐 걱정돼요. 직접 해보셨을 땐 누구 손을 거쳐서 어디까지 갔어요?
 
 **관계 제외 · 답변 일부**
 
-> 구체적으로 누구 손을 거쳤는지 이름을 보태진 않을게요.
+> 〈놀면 뭐하니?〉에서 처음 잡은 드럼으로 만든 비트가 여러 곡으로 이어졌고, ‘유고스타’ 이름으로 드럼 독주회까지 갔어요.
 
 **관계 포함 · 답변 일부**
 
-> 〈놀면 뭐하니?〉에서 처음 나온 드럼 비트는 유희열 씨와 이적 씨가 이어받아 여러 곡으로 갔고, 나중엔 유고스타 드럼 독주회까지 열렸어요.
+> 〈놀면 뭐하니?〉에서 제가 처음 잡은 드럼 비트가 유희열 씨와 이적 씨 손을 거쳐 여러 곡으로 이어졌고, 저는 유고스타라는 이름으로 독주회까지 했어요.
 
 조언만 요청했을 때는 두 답변 모두 동료 이름을 언급하지 않았습니다. 그 결과를 보고 협업 과정을 직접 묻는 문항을 추가했습니다. 질문마다 두 조건을 한 번씩만 실행했으므로 일반적인 성능 향상이나 사용자 선호도를 뜻하지 않습니다. [다섯 질문과 답변 전문](public-context.json)에는 일상적인 공지와 사생활 요청도 남겼습니다.
 

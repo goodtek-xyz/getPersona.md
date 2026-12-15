@@ -16,6 +16,7 @@ assert.equal(panel.runs.length, panel.questions.length * panel.rounds * 2);
 const prompts = [];
 const names = panel.questions.flatMap(([, , expected]) => expected);
 for (const [id, question, expected] of panel.questions) {
+  assert.equal(study.questionEditing.edited['panel.' + id], question);
   const without = full.replace(/^- relationship: .*\n/gm, (line) =>
     !expected.length || expected.some((name) => line.includes(name)) ? '' : line,
   );
