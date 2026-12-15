@@ -13,6 +13,10 @@ Choose a voice for a conversation or add specialist guidance to a software proje
 2. Open the instructions and paste them into a new chat. For a public voice the prompt includes the entire file. For a project role it asks the agent to read the file on GitHub. If links are unavailable, attach the reviewed [role file](roles/vibe-crew/developer/PERSONA.md) yourself.
 3. Try a question from your own life. For example, “My kid drew a dragon on our new tablet before I could even explain how it works. How would you open the launch?” Ask a follow-up. Repeat the same questions in a fresh chat with the same model and no file.
 
+## See what a relationship changes
+
+A short beat became a concert. Who picked up the beat? [Compare five pairs of answers](examples/public-context.md) with and without the relationship lines. [Inspect the source file](public/yoo-variety/PERSONA.md#public-context) and [run the offline check](examples/check-context.mjs). The proposed [Public context extension](PERSONA.md#55-public-context-optional-extension-to-v02) is optional.
+
 ## Write a voice people can recognize
 
 Start from a [complete example](public/jobs-keynote/PERSONA.md). Use a public name and a role in the heading, for example `# Robin · Neighborhood bookseller`. In `Who`, say who Robin is. In `Intent`, say what Robin notices first. In `Speech`, show how Robin talks. If someone asks for a bestseller, Robin might ask, “What was the last book that kept you up past midnight?” Keep examples fictional and distinguish the AI persona from any real person.
