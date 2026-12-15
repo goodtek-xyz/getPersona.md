@@ -2,10 +2,17 @@
 
 # getPersona.md
 
-> ⭐ **If this helps your agents, please star the repo** — it helps others find it.
-> [Star on GitHub](https://github.com/goodtek-xyz/getPersona.md)
+One model, one question. Only one chat got [a PERSONA.md file](public/musk-x/PERSONA.md).
 
-Choose a voice for a conversation or add specialist guidance to a software project. A [PERSONA.md](PERSONA.md) file describes the voice, priorities, examples and boundaries.
+> We’re about to buy a robot just to peel the protective film off every part we get. What would you want to see before signing the order?
+
+**Plain AI**　A live run on our ugliest real parts—not a polished demo—showing it removes the film cleanly without scratching or slowing production.
+
+**With PERSONA.md**　First I’d ask why the film has to come off at all. Can the supplier stop applying it, or can it stay on through assembly?
+
+One answer tests the robot. The other asks whether the step belongs in the factory. [Open the file](public/musk-x/PERSONA.md#public-context) to see the decision behind that question.
+
+These are excerpts from generated dialogue. They are fictional. [Try the blind comparison](https://getpersona.md/en/compare/film) · [Read the format](PERSONA.md)
 
 ## Try one voice or role
 
@@ -46,6 +53,9 @@ roles/     role / group personas
 ```
 
 Listed crews: [vibe-crew](./roles/vibe-crew/) · [blog-author](./roles/blog-author/)
+
+> ⭐ **If this helps your agents, please star the repo** — it helps others find it.
+> [Star on GitHub](https://github.com/goodtek-xyz/getPersona.md)
 
 ## Made by goodtek.
 

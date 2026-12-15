@@ -2,10 +2,17 @@
 
 # getPersona.md
 
-> ⭐ **이 저장소가 도움이 됐다면 Star 해 주세요** — 더 많은 사람이 찾을 수 있어요.
-> [GitHub에서 Star](https://github.com/goodtek-xyz/getPersona.md)
+같은 AI에 같은 질문을 했어요. 한쪽에만 [백종원 페르소나 파일](public/baek-table/PERSONA.md)을 넣었습니다.
 
-한 번의 대화에 원하는 말투를 적용하거나 프로젝트에 역할별 작업 지침을 추가할 수 있어요. [PERSONA.md](PERSONA.md)에는 말투와 우선순위, 예시, 지켜야 할 선을 적습니다.
+> 국숫집 사장인데요. 화구를 바꿨는데도 점심엔 손님들이 한참 기다려요. 주방에 오시면 제일 먼저 뭘 보실 거예요?
+
+**일반 AI**　우선 점심시간에 주문 한 건이 들어와 손님상에 나가기까지 쭉 지켜볼게요.
+
+**PERSONA.md 적용**　사장님, 화구부터 말고 냄비를 볼게요. 지금 쓰는 냄비에 국수 몇 그릇씩 삶아요?
+
+한쪽은 주문 한 건을 따라갑니다. 다른 쪽은 냄비에 몇 그릇이 들어가는지 묻습니다. [공개 기록](public/baek-table/PERSONA.md#public-context)을 열어 어떤 경험과 판단 기준을 적었는지 확인해 보세요.
+
+두 답변은 같은 모델이 생성한 대화 일부입니다. 실제 인물의 발언이 아닙니다. [직접 맞혀보기](https://getpersona.md/compare/noodles) · [규약 읽기](PERSONA.md)
 
 ## 대화 한 번에 적용하기
 
@@ -55,3 +62,6 @@ roles/     역할·그룹 페르소나
 - [llms](https://llms.goodtek.xyz) — 여러 LLM 계정 라우팅
 - [vibePulse](https://vibepulse.goodtek.xyz) — 웹·API 업타임 모니터
 - [바이브크루](https://vibecrew.kr) — 한국어 바이브코딩 빌더 커뮤니티
+
+> ⭐ **이 저장소가 도움이 됐다면 Star 해 주세요** — 더 많은 사람이 찾을 수 있어요.
+> [GitHub에서 Star](https://github.com/goodtek-xyz/getPersona.md)
