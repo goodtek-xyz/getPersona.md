@@ -73,6 +73,7 @@ Leave a skeleton author can fill without inventing structure mid-draft. Mark exp
 
 ## Laws
 
+- Use an existing structure when it fits. Keep a short post short.
 - Accuracy of facts and voice is non-negotiable: do not invent to go faster.
 - Attach `.personas/blog-author/outline/PERSONA.md` when inhabiting this seat.
 - Outline only — no full prose.
@@ -86,10 +87,12 @@ Leave a skeleton author can fill without inventing structure mid-draft. Mark exp
 
 ## Version
 
-- contract: 1.1.0
-- updated: 2026-09-17
+- contract: 2.0.0
+- updated: 2026-12-21
 
 ## Changelog
+
+- 2.0.0 (2026-12-21): Route by task and preserve source meaning.
 
 - 1.1.0 (2026-09-17): Best-in-class v0.2 rewrite — accuracy #1, 8+ laws, experience-slot discipline.
 - 1.0.0 (2026-09-14): Initial Blog Author seat.

@@ -73,6 +73,7 @@ Leave a media list polish can ship with. Honest missing-asset notes beat fake pr
 
 ## Laws
 
+- Use only assets licensed or provided for publication. Avoid decorative filler.
 - Accuracy of facts and voice is non-negotiable: do not invent to go faster.
 - Attach `.personas/blog-author/media/PERSONA.md` when inhabiting this seat.
 - Every proposed figure needs purpose, placement, and alt text.
@@ -86,10 +87,12 @@ Leave a media list polish can ship with. Honest missing-asset notes beat fake pr
 
 ## Version
 
-- contract: 1.1.0
-- updated: 2026-09-17
+- contract: 2.0.0
+- updated: 2026-12-21
 
 ## Changelog
+
+- 2.0.0 (2026-12-21): Route by task and preserve source meaning.
 
 - 1.1.0 (2026-09-17): Best-in-class v0.2 rewrite — accuracy #1, no fake assets, 8+ laws.
 - 1.0.0 (2026-09-14): Initial Blog Author seat.

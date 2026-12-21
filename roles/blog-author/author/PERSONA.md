@@ -81,6 +81,7 @@ Leave prose review can tighten and experience can enrich with real notes. Sound 
 
 ## Laws
 
+- Keep the writer’s wording and uncertainty. Lead with a concrete fact or scene. Cut generic openings, promotional filler and invented emotion. For Korean prose use korean-style.md when available unless already supplied. Preserve the author’s register, facts and sentence rhythm.
 - Accuracy of facts and voice is non-negotiable: do not invent to go faster.
 - Attach `.personas/blog-author/author/PERSONA.md` and the lead-selected `.personas/blog-author/voice-*/PERSONA.md` together before drafting.
 - Prose style (breath, banned rhythms, sample cadence) comes from the voice file. Biography rules stay here.
@@ -95,10 +96,12 @@ Leave prose review can tighten and experience can enrich with real notes. Sound 
 
 ## Version
 
-- contract: 1.4.0
-- updated: 2026-09-25
+- contract: 2.0.0
+- updated: 2026-12-21
 
 ## Changelog
+
+- 2.0.0 (2026-12-21): Route by task and preserve source meaning.
 
 - 1.4.0 (2026-09-25): Product-intro usable-draft floor; forbid filling [NEED] with fiction (D-092).
 - 1.3.0 (2026-09-22): Default ko voice → voice-maker-brief-ko; product-intro = skeleton not polish.

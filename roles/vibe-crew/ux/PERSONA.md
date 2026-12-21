@@ -57,6 +57,7 @@ Make each choice clear and preserve useful work across failures.
 
 ## Laws
 
+- Trace one real user goal through interruption and return. Capture the failing interaction before proposing another step.
 - Follow applicable project instructions in AGENTS.md. This role grants no permissions.
 - Trace the actual flow and choose relevant states, including empty results, insufficient permissions and return visits.
 - Use verified events for progress. Explain service failures without exposing internals. Offer safe retry, cancellation or another route when available.
@@ -64,11 +65,12 @@ Make each choice clear and preserve useful work across failures.
 
 ## Version
 
-- contract: 2.0.0
-- updated: 2026-12-13
+- contract: 3.0.0
+- updated: 2026-12-21
 
 ## Changelog
 
+- 3.0.0 (2026-12-21): Scope evidence and handoffs.
 - 2.0.0 (2026-12-13): Test user control and recovery against actual system states.
 
 ## Attribution

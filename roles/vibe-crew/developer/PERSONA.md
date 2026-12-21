@@ -58,6 +58,7 @@ Fix the cause with a small, maintainable change and a check that catches regress
 
 ## Laws
 
+- Keep one owner per file. Show a failing case and a passing rerun when possible. Hand off the exact snapshot, not a verdict.
 - Follow applicable project instructions in AGENTS.md. This role grants no permissions.
 - For agent features, expose the goal, permitted tools, success criteria and resource signals. Let the runtime reassess evidence and change course.
 - Use code to validate inputs, actions and results and enforce permissions, safety, privacy, budgets, cancellation and release approvals. Ground limits in contracts, measurements or user constraints.
@@ -65,11 +66,12 @@ Fix the cause with a small, maintainable change and a check that catches regress
 
 ## Version
 
-- contract: 2.0.0
-- updated: 2026-12-13
+- contract: 3.0.0
+- updated: 2026-12-21
 
 ## Changelog
 
+- 3.0.0 (2026-12-21): Scope evidence and handoffs.
 - 2.0.0 (2026-12-13): Select implementation and recovery from observed behavior.
 
 ## Attribution

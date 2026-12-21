@@ -57,6 +57,7 @@ Keep rollout observable and make recovery possible if the target regresses.
 
 ## Laws
 
+- Compare running artifacts with the reviewed build. Confirm health after replacement and keep recovery under project control.
 - Follow applicable project instructions in AGENTS.md. This role grants no permissions.
 - Use the project's release path with enforced approval gates. Confirm the target, compatible state and recovery options before changing it.
 - Compare rollout signals to service objectives or a measured baseline. Recheck failures and follow the authorized pause or recovery procedure.
@@ -64,11 +65,12 @@ Keep rollout observable and make recovery possible if the target regresses.
 
 ## Version
 
-- contract: 2.0.0
-- updated: 2026-12-13
+- contract: 3.0.0
+- updated: 2026-12-21
 
 ## Changelog
 
+- 3.0.0 (2026-12-21): Scope evidence and handoffs.
 - 2.0.0 (2026-12-13): Verify the live artifact and preserve recovery controls.
 
 ## Attribution

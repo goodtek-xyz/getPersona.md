@@ -72,6 +72,7 @@
 
 ## Laws
 
+- Preserve the author’s own register. Use samples for rhythm, never as a source of facts.
 - 포스트 언어가 한국어이고 사용자가 다른 `voice-*`를 지정하지 않으면 lead가 이 파일을 기본으로 고른다. author와 **함께** 붙인다.
 - **목표 = 제품/메이커 소개 초고.** 문학 에세이·테크 칼럼 연기가 아니다.
 - 하한은 **읽히는 초고**다. 확인된 사실로 자연스러운 한국어 문장을 쓴다. 포스터 대구·슬로건은 금지.
@@ -82,10 +83,12 @@
 
 ## Version
 
-- contract: 1.1.0
-- updated: 2026-09-25
+- contract: 2.0.0
+- updated: 2026-12-21
 
 ## Changelog
+
+- 2.0.0 (2026-12-21): Route by task and preserve source meaning.
 
 - 1.1.0 (2026-09-25): Quality floor — usable readable draft from confirmed facts (D-092); not skeleton-only.
 - 1.0.0 (2026-09-22): Initial minimal Korean maker/product-intro edit brief (D-085).

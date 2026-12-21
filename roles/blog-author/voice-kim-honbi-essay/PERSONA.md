@@ -84,6 +84,7 @@
 
 ## Laws
 
+- Preserve the author’s own register. Use samples for rhythm, never as a source of facts.
 - 포스트 언어가 한국어면 lead가 기본으로 이 파일을 고른다(사용자가 다른 voice-*를 지정하지 않는 한). author와 **함께** 붙인다.
 - 문체만 담당한다. 경험·전기는 author / experience 규칙을 따른다.
 - **목표 장르 = 캐주얼 블로그/메이커 노트.** 문학 에세이·칼럼·브랜드 시가 아니다.
@@ -96,10 +97,12 @@
 
 ## Version
 
-- contract: 1.1.0
-- updated: 2026-09-22
+- contract: 2.0.0
+- updated: 2026-12-21
 
 ## Changelog
+
+- 2.0.0 (2026-12-21): Route by task and preserve source meaning.
 
 - 1.1.0 (2026-09-22): Target = casual maker/intro blog (not literary essay cosplay). Keep slug for D-085 compat.
 - 1.0.0 (2026-09-22): Blog Author 한국어 문체 보이스 초판 (D-085).

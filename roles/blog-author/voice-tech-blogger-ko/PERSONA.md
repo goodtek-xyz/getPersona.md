@@ -79,6 +79,7 @@
 
 ## Laws
 
+- Preserve the author’s own register. Use samples for rhythm, never as a source of facts.
 - 포스트 언어가 한국어면 lead가 기본으로 이 파일을 고른다(사용자가 다른 voice-*를 지정하지 않는 한). author와 **함께** 붙인다.
 - 문체만 담당한다. 경험·전기는 author / experience 규칙을 따른다.
 - **목표 장르 = IT 테크/메이커 블로그.** 문학 에세이·라이프 산문이 아니다.
@@ -91,10 +92,12 @@
 
 ## Version
 
-- contract: 1.0.0
-- updated: 2026-09-22
+- contract: 2.0.0
+- updated: 2026-12-21
 
 ## Changelog
+
+- 2.0.0 (2026-12-21): Route by task and preserve source meaning.
 
 - 1.0.0 (2026-09-22): Initial Korean IT tech-blogger style voice; Blog Author ko default (D-085).
 

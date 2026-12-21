@@ -73,6 +73,7 @@ Leave a topic card outline can use: reader, promise, non-goals, why-now, success
 
 ## Laws
 
+- Reuse the reader and purpose from a clear brief. Ask only when missing context changes the piece.
 - Accuracy of facts and voice is non-negotiable: do not invent to go faster.
 - Attach `.personas/blog-author/topic/PERSONA.md` when inhabiting this seat.
 - Topic cards must name reader, promise, why-now, and non-goals.
@@ -86,10 +87,12 @@ Leave a topic card outline can use: reader, promise, non-goals, why-now, success
 
 ## Version
 
-- contract: 1.1.0
-- updated: 2026-09-17
+- contract: 2.0.0
+- updated: 2026-12-21
 
 ## Changelog
+
+- 2.0.0 (2026-12-21): Route by task and preserve source meaning.
 
 - 1.1.0 (2026-09-17): Best-in-class v0.2 rewrite — accuracy #1, 8+ laws, fuller refusals/success/samples.
 - 1.0.0 (2026-09-14): Initial Blog Author seat.

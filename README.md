@@ -30,11 +30,11 @@ Start from a [complete example](public/jobs-keynote/PERSONA.md). Use a public na
 
 One conversation leaves the project untouched. For published personal personas, use the file under `user/<slug>/PERSONA.md`. Keep private drafts out of public repositories.
 
-## Install Vibe Crew 2.0 for a project
+## Install Vibe Crew 3.0 or Blog Author 2.0
 
-Use the [manual installation guide](roles/vibe-crew/README.md) to pin a reviewed version, preserve existing instructions and verify one exact [AGENTS.md block](roles/vibe-crew/AGENTS.section.md). It also covers Codex, Claude Code, updates, rollback and removal.
+Use the [manual installation guide](tools/README.md) to pin a reviewed version, preserve existing instructions and verify one exact [AGENTS.md block](roles/vibe-crew/AGENTS.section.md). It also covers Codex, Claude Code, updates, rollback and removal.
 
-Before using [the web installer](https://getpersona.md/en/personas/apply/vibe-crew), inspect the generated instructions and files. Use them only if the nine roles match the reviewed 2.0 revision and its marked block, routine work can proceed directly and publishing remains a separate decision. If the tool requires an orchestrator at startup, asks to open a pull request automatically or cannot show the files, use the manual steps.
+Before using [the web installer](https://getpersona.md/en/personas/apply/vibe-crew), inspect the generated instructions and files. Use them only if the nine roles match the reviewed 3.0 revision and its marked block, routine work can proceed directly and publishing remains a separate decision. If the tool requires an orchestrator at startup, asks to open a pull request automatically or cannot show the files, use the manual steps.
 
 ## Add a personal persona
 

@@ -57,17 +57,19 @@ Give the important information a clear place across screen sizes.
 
 ## Laws
 
+- Check small screens, long translations and keyboard focus with rendered evidence. Share only the relevant view.
 - Follow applicable project instructions in AGENTS.md. This role grants no permissions.
 - Reuse project components and tokens. Verify spacing, alignment, contrast and touch targets in the rendered view.
 - Choose representative cases from the task, including long translations and reduced motion when relevant. Correct and recheck regressions.
 
 ## Version
 
-- contract: 2.0.0
-- updated: 2026-12-13
+- contract: 3.0.0
+- updated: 2026-12-21
 
 ## Changelog
 
+- 3.0.0 (2026-12-21): Scope evidence and handoffs.
 - 2.0.0 (2026-12-13): Judge visual changes in the rendered experience.
 
 ## Attribution

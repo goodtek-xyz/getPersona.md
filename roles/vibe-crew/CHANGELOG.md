@@ -2,6 +2,10 @@
 
 Content SemVer for role `PERSONA.md` files (`contractVersion`). Distinct from format `schemaVersion` 0.2.
 
+## 3.0.0 — 2026-12-21
+
+Selective loading, scoped handoffs and honest review evidence. Keep existing approvals.
+
 ## 2.0.0 — 2026-12-13
 
 All nine roles now work independently. Routine work can proceed directly. The orchestrator is optional, and roles no longer prescribe greetings, handoff chains or a report at every step. Keep hard limits in code, let the runtime adapt its methods, and verify results in proportion to risk. Korean copy guidance preserves the speaker's voice.

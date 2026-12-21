@@ -2,6 +2,10 @@
 
 Content SemVer for role `PERSONA.md` files (`contractVersion`).
 
+## 2.0.0 — 2026-12-21
+
+Activate only for blog tasks. Keep Korean editing guidance available after installation.
+
 ## 1.7.0 — 2026-09-25
 
 - **D-092 quality floor:** Korean default `voice-maker-brief-ko` **1.1.0** — usable readable draft from confirmed facts (소개→왜→어떻게→지금/아직→부탁); skeleton-only is failure; still no invented biography / poster couplets.

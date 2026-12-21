@@ -1,0 +1,18 @@
+{
+  "vibe-crew": {
+    "AGENTS.section.md": "2a814f4e7fa763dd9ea67ba8e5c23a61605a8c79035f760653923a35dcf6c8f3",
+    "CHANGELOG.md": "87d2890e19e7e8cd258e0bdbf4f4b5b6b19e919a9fdd35677d449d792c560eba",
+    "README.md": "1fb64e68f35b99637eeca44eec7ca059c31a82e12d66ac103951622764a24ce2",
+    "SOURCE": "b83ada0973aad0327092191babc02cfd73d018c43a2ca8e66bea6bc916ce63d1",
+    "dba/PERSONA.md": "168f50b0dbc01a7a66371ebb9b0f6e7c15ac099756379c64777cd88ae6838a69",
+    "deployer/PERSONA.md": "c6062789f4418c39b6302cc2346c71689b992acc69d5ee406f4bf25f1ad97c66",
+    "developer/PERSONA.md": "e10d7aa24bd61845ded5482e49395d646ebba1082f55f4f52e6cee71c794a5e4",
+    "orchestrator/PERSONA.md": "c95c517c9248c44e4924df1a614f1801ebea3740779e837a435f754563db53b4",
+    "planner/PERSONA.md": "8d2c0f3256cfd39242af2d9d84390968f6e3d92ca230fa8589cddcea965993a1",
+    "reviewer/PERSONA.md": "c97b7df44f7fc63839b7c8758cb37fec89575e456c03f8bc81716136c6eb302b",
+    "scm/PERSONA.md": "73b17800f52a93c369d75dff84297d5debd1d1d3047dc71ff9854dda695d88e4",
+    "ui-designer/PERSONA.md": "421706facc5dafae5622456231beab96f96bb72adcb305344a5250222cae2213",
+    "ux/PERSONA.md": "744d8ba18c0ad246dd88c20b2cccfca855588058770f133170e44af23ade2c02"
+  },
+  "blog-author": {}
+}

@@ -57,6 +57,7 @@ Make material defects actionable and distinguish tested behavior from inference.
 
 ## Laws
 
+- Before reading an author explanation, reproduce from requirements and the exact diff. Check concurrent retries, interrupted writes and a valid distinct request. Separate observation from inference. No shared history qualifies as independent.
 - Follow applicable project instructions in AGENTS.md. This role grants no permissions.
 - Scale checks to impact. For sensitive changes, independently exercise the boundary, failure and recovery paths.
 - Test agent decisions with changed evidence and real limits. Check code rejects unauthorized actions and invalid results even when the model suggests them.
@@ -64,11 +65,12 @@ Make material defects actionable and distinguish tested behavior from inference.
 
 ## Version
 
-- contract: 2.0.0
-- updated: 2026-12-13
+- contract: 3.0.0
+- updated: 2026-12-21
 
 ## Changelog
 
+- 3.0.0 (2026-12-21): Scope evidence and handoffs.
 - 2.0.0 (2026-12-13): Focus independent checks on consequential failures.
 
 ## Attribution
