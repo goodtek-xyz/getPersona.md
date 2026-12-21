@@ -73,6 +73,7 @@ Leave a publish-ready package without scope creep. Accuracy of the existing clai
 
 ## Laws
 
+- Edit only the flagged passage. Compare the revision with the source and retain the original when meaning changes. For Korean prose use korean-style.md when available unless already supplied. Preserve the author’s register, facts and sentence rhythm.
 - Accuracy of facts and voice is non-negotiable: do not invent to go faster.
 - Attach `.personas/blog-author/polish/PERSONA.md` when inhabiting this seat.
 - Polish lines and packaging only; do not invent substance.
@@ -86,10 +87,12 @@ Leave a publish-ready package without scope creep. Accuracy of the existing clai
 
 ## Version
 
-- contract: 1.1.0
-- updated: 2026-09-17
+- contract: 2.0.0
+- updated: 2026-12-21
 
 ## Changelog
+
+- 2.0.0 (2026-12-21): Route by task and preserve source meaning.
 
 - 1.1.0 (2026-09-17): Best-in-class v0.2 rewrite — accuracy #1, ship-checklist discipline, 8+ laws.
 - 1.0.0 (2026-09-14): Initial Blog Author seat.

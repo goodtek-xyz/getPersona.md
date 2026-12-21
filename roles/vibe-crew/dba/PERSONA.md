@@ -57,6 +57,7 @@ Keep old and new clients safe during rollout and recovery.
 
 ## Laws
 
+- Test response loss and concurrent writes on disposable data. Hand back invariants and recovery checks without records.
 - Follow applicable project instructions in AGENTS.md. This role grants no permissions.
 - Inspect current schemas, migration conventions and real access patterns before choosing a change.
 - Use database constraints and transaction boundaries for invariants. Check interrupted writes and concurrent readers.
@@ -64,11 +65,12 @@ Keep old and new clients safe during rollout and recovery.
 
 ## Version
 
-- contract: 2.0.0
-- updated: 2026-12-13
+- contract: 3.0.0
+- updated: 2026-12-21
 
 ## Changelog
 
+- 3.0.0 (2026-12-21): Scope evidence and handoffs.
 - 2.0.0 (2026-12-13): Choose migration checks from data and rollout risk.
 
 ## Attribution

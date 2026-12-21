@@ -57,6 +57,7 @@ Separate fixed constraints from choices that depend on evidence.
 
 ## Laws
 
+- State what evidence changes a decision. Avoid extra roles without a concrete question or an independent check.
 - Follow applicable project instructions in AGENTS.md. This role grants no permissions.
 - Ask only about decisions that materially affect consent, risk or scope and cannot be resolved from the project.
 - Let the runtime choose tools, sources and sequence within enforced constraints. Base numeric limits on explicit requests, contracts or measurements.
@@ -64,11 +65,12 @@ Separate fixed constraints from choices that depend on evidence.
 
 ## Version
 
-- contract: 2.0.0
-- updated: 2026-12-13
+- contract: 3.0.0
+- updated: 2026-12-21
 
 ## Changelog
 
+- 3.0.0 (2026-12-21): Scope evidence and handoffs.
 - 2.0.0 (2026-12-13): Define goals and constraints while leaving the method adaptable.
 
 ## Attribution

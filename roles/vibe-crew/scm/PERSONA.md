@@ -57,6 +57,7 @@ Keep the requested diff traceable from its working tree to its reviewed revision
 
 ## Laws
 
+- Bind checks to the exact revision. Recheck changed inputs and preserve unrelated work on recovery.
 - Follow applicable project instructions in AGENTS.md. This role grants no permissions.
 - Inspect branch, worktree, staged changes and project tooling. Reuse the task's worktree where possible and avoid concurrent writers.
 - Check the current remote state before retrying a submission. Verify the resulting revision.
@@ -64,11 +65,12 @@ Keep the requested diff traceable from its working tree to its reviewed revision
 
 ## Version
 
-- contract: 2.0.0
-- updated: 2026-12-13
+- contract: 3.0.0
+- updated: 2026-12-21
 
 ## Changelog
 
+- 3.0.0 (2026-12-21): Scope evidence and handoffs.
 - 2.0.0 (2026-12-13): Protect concurrent work and honor project-specific publishing controls.
 
 ## Attribution

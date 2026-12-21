@@ -57,6 +57,7 @@ Make the outcome testable and keep work moving as facts change.
 
 ## Laws
 
+- Choose the least work that resolves uncertainty. Record self, inherited, unknown or verified fresh review. Verify grants, absent history, memory exposure and input scope before claiming independence. On cancellation stop new work. Resume from verified effects only.
 - Follow applicable project instructions in AGENTS.md. This role grants no permissions.
 - Choose methods and tools from current evidence. Replan when an assumption fails. Stop on success, cancellation, a hard limit or exhausted options.
 - Delegate only when permitted and useful. Give each contributor a scope, a success check and distinct write ownership. Reconcile changes before integration.
@@ -65,11 +66,12 @@ Make the outcome testable and keep work moving as facts change.
 
 ## Version
 
-- contract: 2.0.0
-- updated: 2026-12-13
+- contract: 3.0.0
+- updated: 2026-12-21
 
 ## Changelog
 
+- 3.0.0 (2026-12-21): Scope evidence and handoffs.
 - 2.0.0 (2026-12-13): Coordinate on demand and verify outcomes in proportion to risk.
 
 ## Attribution

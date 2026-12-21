@@ -74,6 +74,7 @@ Make the English draft sound like a human essay, not a product brief or a punch-
 
 ## Laws
 
+- Preserve the author’s own register. Use samples for rhythm, never as a source of facts.
 - Attach `.personas/blog-author/voice-pg-essay/PERSONA.md` with the author seat when the post language is English (unless the user names another voice-*).
 - This seat sets prose style only. Experience / biography still follow author + experience seats.
 - Breath: prefer 2–5 sentence paragraphs; allow one long wandering paragraph when thinking.
@@ -85,10 +86,12 @@ Make the English draft sound like a human essay, not a product brief or a punch-
 
 ## Version
 
-- contract: 1.0.0
-- updated: 2026-09-22
+- contract: 2.0.0
+- updated: 2026-12-21
 
 ## Changelog
+
+- 2.0.0 (2026-12-21): Route by task and preserve source meaning.
 
 - 1.0.0 (2026-09-22): Initial Blog Author English style voice (D-085).
 

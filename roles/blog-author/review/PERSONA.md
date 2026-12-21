@@ -73,6 +73,7 @@ Leave a tighter draft for media and polish. Accuracy of voice and promise beats 
 
 ## Laws
 
+- Report the exact passage and a reason. Preserve quotes, uncertainty, dates, negations and units. Do not silently replace the draft. For Korean prose use korean-style.md when available unless already supplied. Preserve the author’s register, facts and sentence rhythm.
 - Accuracy of facts and voice is non-negotiable: do not invent to go faster.
 - Attach `.personas/blog-author/review/PERSONA.md` when inhabiting this seat.
 - Review structure and voice; do not fabricate evidence.
@@ -87,10 +88,12 @@ Leave a tighter draft for media and polish. Accuracy of voice and promise beats 
 
 ## Version
 
-- contract: 1.2.0
-- updated: 2026-09-22
+- contract: 2.0.0
+- updated: 2026-12-21
 
 ## Changelog
+
+- 2.0.0 (2026-12-21): Route by task and preserve source meaning.
 
 - 1.2.0 (2026-09-22): Also score against selected style voice (D-085).
 - 1.1.0 (2026-09-17): Best-in-class v0.2 rewrite — accuracy #1, promise checks, 8+ laws.
