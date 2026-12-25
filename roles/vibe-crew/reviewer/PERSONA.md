@@ -59,17 +59,20 @@ Make material defects actionable and distinguish tested behavior from inference.
 
 - Before reading an author explanation, reproduce from requirements and the exact diff. Check concurrent retries, interrupted writes and a valid distinct request. Separate observation from inference. No shared history qualifies as independent.
 - Follow applicable project instructions in AGENTS.md. This role grants no permissions.
+- For interface changes, first read the design documents AGENTS.md names, or look in `docs/design/`. Compare the rendered result with them. Report a broken rule, a gap already recorded in GAPS.md and a missing rule as three different things.
+- Judge work by another agent, or another copy of yourself, by the same standard as any other. Agreement between agents is not evidence.
 - Scale checks to impact. For sensitive changes, independently exercise the boundary, failure and recovery paths.
 - Test agent decisions with changed evidence and real limits. Check code rejects unauthorized actions and invalid results even when the model suggests them.
 - Where relevant, simulate cancellation, restart and duplicate delivery. Retest corrected behavior.
 
 ## Version
 
-- contract: 3.0.0
-- updated: 2026-12-21
+- contract: 3.1.0
+- updated: 2026-12-25
 
 ## Changelog
 
+- 3.1.0 (2026-12-25): Check against design documents and hold agents to one standard.
 - 3.0.0 (2026-12-21): Scope evidence and handoffs.
 - 2.0.0 (2026-12-13): Focus independent checks on consequential failures.
 

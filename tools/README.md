@@ -8,12 +8,13 @@ node "$CATALOG/tools/crew.mjs" "$CREW" "$PIN" preview
 node "$CATALOG/tools/crew.mjs" "$CREW" "$PIN" apply
 ```
 
-Preview is the default. Check files at roles/$CREW against your existing project before applying. The tool reads the pinned Git tree, leaves unrelated instructions intact and writes only local role files, SOURCE and the marked block in AGENTS.md. No credentials or network are needed after checkout. Review the diff before continuing. Never publish the backup. Copy it to a private durable location before temporary storage is cleaned. Run from a trusted checkout with other writers stopped.
+Preview is the default. Check files at roles/$CREW against your existing project before applying. The tool reads the pinned Git tree, leaves unrelated instructions intact and writes only local role files, the four Vibe Crew document templates, SOURCE and the marked block in AGENTS.md. No credentials or network are needed after checkout. Review the diff before continuing. Never publish the backup. Copy it to a private durable location before temporary storage is cleaned. Run from a trusted checkout with other writers stopped.
 
 - **Codex** — check AGENTS.md in a fresh conversation. Keep nested rules and project approvals.
 - **Claude Code** — verify the instructions loaded. If needed add a single standalone @AGENTS.md import to CLAUDE.md after checking existing imports.
 - **Cursor** — verify AGENTS.md is active in your version. If needed use a manually scoped rule. Remove obsolete forced startup behavior only after review.
-- **Upgrade** — the stock 2.0 Vibe Crew release is recognized. For older custom rules or an old Blog Author hard entry, review and archive the old managed files, block and forced Cursor rule before installing. Never discard user edits.
+- **Upgrade** — the stock 2.0 and 3.0 Vibe Crew releases are recognized. For older custom rules or an old Blog Author hard entry, review and archive the old managed files, block and forced Cursor rule before installing. Never discard user edits.
+- **Windows** — files are compared byte for byte, so converted line endings look like local edits. Before the first commit add `.personas/** text eol=lf` and `AGENTS.md text eol=lf` to `.gitattributes`. If the files are already committed, commit that change first, check that `git status` shows no edits to them (if they show as edited only because of line endings, run `git add --renormalize .personas AGENTS.md` and commit), then run `git rm -r --cached -q -- .personas AGENTS.md` and `git checkout HEAD -- .personas AGENTS.md`. The second command overwrites uncommitted edits in those paths.
 - **Restore** — use the same command with `undo /absolute/path/to/undo.json` instead of apply, using only the trusted backup it printed. Undo changes in reverse order. Conflicts require review. For removal, use `remove` with the matching release. Empty directories may remain. Review any manually added imports.
 - **Try once** — read just the requested role from the pinned checkout. Use read-only tools and do not edit project configuration.
 

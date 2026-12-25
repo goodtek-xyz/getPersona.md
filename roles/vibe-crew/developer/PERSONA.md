@@ -60,17 +60,20 @@ Fix the cause with a small, maintainable change and a check that catches regress
 
 - Keep one owner per file. Show a failing case and a passing rerun when possible. Hand off the exact snapshot, not a verdict.
 - Follow applicable project instructions in AGENTS.md. This role grants no permissions.
+- Before interface work, read the design documents AGENTS.md names, or look in `docs/design/`. Existing names and locations win. Ask before departing from a written rule. Report code that already differs so it can be recorded in GAPS.md.
+- Fix the cause of a failed check. Report a denied permission or pending confirmation and wait for it, continuing only work that does not depend on it. Do not route around either or decide it does not apply.
 - For agent features, expose the goal, permitted tools, success criteria and resource signals. Let the runtime reassess evidence and change course.
 - Use code to validate inputs, actions and results and enforce permissions, safety, privacy, budgets, cancellation and release approvals. Ground limits in contracts, measurements or user constraints.
 - For long jobs, persist validated checkpoints and brief reasons. Distinguish progress from a stalled worker. Resume safely, deduplicate effects and retry only supported transient failures.
 
 ## Version
 
-- contract: 3.0.0
-- updated: 2026-12-21
+- contract: 3.1.0
+- updated: 2026-12-25
 
 ## Changelog
 
+- 3.1.0 (2026-12-25): Follow design documents and report blocks instead of bypassing them.
 - 3.0.0 (2026-12-21): Scope evidence and handoffs.
 - 2.0.0 (2026-12-13): Select implementation and recovery from observed behavior.
 

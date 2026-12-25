@@ -72,3 +72,47 @@ test('undo first install and protect symlinks and legacy rules', (t) => {
   assert.throws(() => run(b, 'apply'));
   assert(!existsSync(file('AGENTS.md')));
 });
+test('install templates and upgrade each stock release', (t) => {
+  const home = join(script, '..', '..');
+  const show = (rev, path) =>
+    execFileSync('git', ['-C', home, 'show', rev + ':' + path], {
+      encoding: 'utf8',
+    });
+  for (const rev of [
+    '1d46d7ab7d0c95fe5cb71118163397ca85e3c142',
+    '10850e03fc06a978a693a742d6dfc5f967cbbe13',
+  ]) {
+    const { run, file } = project(t);
+    const names = execFileSync(
+      'git',
+      ['-C', home, 'ls-tree', '-r', '--name-only', rev, 'roles/vibe-crew/'],
+      { encoding: 'utf8' },
+    )
+      .trim()
+      .split('\n');
+    for (const n of names) {
+      const target = file(n.replace('roles/', '.personas/'));
+      mkdirSync(join(target, '..'), { recursive: true });
+      writeFileSync(target, show(rev, n));
+    }
+    writeFileSync(
+      file('AGENTS.md'),
+      'Project rule\n\n' + show(rev, 'roles/vibe-crew/AGENTS.section.md'),
+    );
+    run(v, 'apply');
+    for (const n of ['DESIGN', 'LAYOUT', 'UI', 'UX'])
+      assert.ok(existsSync(file('.personas/vibe-crew/templates/' + n + '.md')));
+    assert.ok(!existsSync(file('docs/design')));
+    assert.match(readFileSync(file('AGENTS.md'), 'utf8'), /^Project rule/);
+    assert.deepEqual(JSON.parse(run(v)).changes, []);
+  }
+});
+test('converted line endings are reported, not overwritten', (t) => {
+  const { run, file } = project(t);
+  run(v, 'apply');
+  const p = file('.personas/vibe-crew/ux/PERSONA.md');
+  const crlf = readFileSync(p, 'utf8').replaceAll('\n', '\r\n');
+  writeFileSync(p, crlf);
+  assert.throws(() => run(v, 'apply'), /Review changes to/);
+  assert.equal(readFileSync(p, 'utf8'), crlf);
+});

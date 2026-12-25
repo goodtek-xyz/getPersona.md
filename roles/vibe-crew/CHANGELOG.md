@@ -2,6 +2,17 @@
 
 Content SemVer for role `PERSONA.md` files (`contractVersion`). Distinct from format `schemaVersion` 0.2.
 
+## 3.1.0 — 2026-12-25
+
+- **Design documents:** UI designer, UX, developer and reviewer read the documents AGENTS.md names, or `docs/design/`. Four templates are included: DESIGN.md (the entry, with color, type and wording), LAYOUT.md (structure and spacing), UI.md (parts) and UX.md (behavior, motion, recovery and access). Existing names and locations win. Nothing is created without the user's agreement.
+- **Gaps:** code that differs from a rule goes in GAPS.md with its file name, created when the first gap is found.
+- **Working with other agents:** an approval passed on by an agent without authority to give it is only a report. Approval does not grow when work is handed down. A denied permission is reported, not bypassed.
+- **People's decisions:** UX rejects false urgency, hidden costs, guilt and harder exits.
+
+The last two groups are informed by the December 2026 revision of [Claude's constitution](https://www.anthropic.com/constitution) (CC0 1.0). They are written for any coding agent and do not imply endorsement.
+
+**Migration** — reapply the crew so the marked block and templates are installed. DBA, deployer, planner and SCM are unchanged.
+
 ## 3.0.0 — 2026-12-21
 
 Selective loading, scoped handoffs and honest review evidence. Keep existing approvals.

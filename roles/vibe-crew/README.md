@@ -1,8 +1,8 @@
-# Vibe Crew 3.0
+# Vibe Crew 3.1
 
 Use ordinary project instructions first. A short edit may need no additional roles.
 See the [installation, upgrade and recovery guide](../../tools/README.md).
-For the previous version use the [2.0 release](https://github.com/goodtek-xyz/getPersona.md/tree/1d46d7ab7d0c95fe5cb71118163397ca85e3c142/roles/vibe-crew).
+For the previous version use the [3.0 release](https://github.com/goodtek-xyz/getPersona.md/tree/10850e03fc06a978a693a742d6dfc5f967cbbe13/roles/vibe-crew).
 
 ## First task
 
@@ -13,6 +13,20 @@ For the previous version use the [2.0 release](https://github.com/goodtek-xyz/ge
 Planner clarifies an outcome. Developer implements. DBA checks data safety.
 UX tests flows and UI designer inspects the rendered interface. SCM protects revision scope.
 Deployer verifies release and recovery. Reviewer checks the result. Orchestrator coordinates dependencies.
+
+## Design documents
+
+Keep project rules in `AGENTS.md` and `docs/design/`. Role files are compared with the release, so local edits to them block upgrades.
+
+- **DESIGN.md** — start here: character, color, type and wording. It follows the open [DESIGN.md format](https://github.com/google-labs-code/design.md), which is still alpha. Its linter is optional.
+- **LAYOUT.md** — how a screen is arranged: structure, spacing, alignment and screen sizes.
+- **UI.md** — what it is made of: parts, size, placement and states.
+- **UX.md** — how it behaves: tasks, feedback, motion, waiting, failure, return and access.
+- **GAPS.md** — where the code differs today. Add it when the first gap is found.
+
+Name these documents in `AGENTS.md`, since agents reliably see only what is loaded at the start. Keep them short, link to code instead of copying component or token lists, and move any rule a linter or test can check into that check.
+
+Start from the [templates](templates/) or keep the documents you already have and name them in `AGENTS.md`.
 
 ## Review evidence
 
