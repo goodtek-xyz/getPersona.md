@@ -42,6 +42,7 @@ const names = git('ls-tree', '-r', '--name-only', pin, source)
   .filter(
     (n) =>
       n.endsWith('/PERSONA.md') ||
+      /^templates\/[A-Z]+\.md$/.test(n) ||
       [
         'AGENTS.section.md',
         'README.md',
@@ -137,8 +138,13 @@ if (action === 'undo') {
         'gi',
       ),
     ) ?? [];
-  const old = JSON.parse(git('show', pin + ':tools/previous.json'))[crew];
-  const known = !!existing && sha(existing) === old['AGENTS.section.md'];
+  // Every stock release that can be upgraded. A match needs all its files.
+  const old = [
+    JSON.parse(git('show', pin + ':tools/previous.json'))[crew],
+  ]
+    .flat()
+    .find((r) => !!existing && sha(existing) === r['AGENTS.section.md']);
+  const known = !!old;
   const has =
     !!existing &&
     ('\n' + txt + '\n').includes('\n' + existing) &&
